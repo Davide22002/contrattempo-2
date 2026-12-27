@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="contrattempo"
+version="0.1.0"
+displayName="Contrattempo"
+description="La dimensione del tempo rotto."

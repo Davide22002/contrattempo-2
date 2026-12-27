@@ -1,0 +1,10 @@
+{
+ "item.contrattempo.clessidra": "Clessidra Capovolta",
+ "item.contrattempo.ingranaggio": "Ingranaggio del Tempo",
+ "item.contrattempo.lancetta": "Lancetta dell'Orologiaio",
+ "item.contrattempo.uovo_orologiaio": "Uovo dell'Orologiaio",
+ "item.contrattempo.uovo_tarlo": "Uovo di Tarlo del Tempo",
+ "entity.contrattempo.orologiaio": "L'Orologiaio",
+ "entity.contrattempo.tarlo": "Tarlo del Tempo",
+ "itemGroup.contrattempo": "Contrattempo"
+}

@@ -1,0 +1,16 @@
+{
+ "type": "contrattempo:contrattempo",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "contrattempo:frammenti",
+  "biome_source": {
+   "type": "minecraft:checkerboard",
+   "scale": 4,
+   "biomes": [
+    "contrattempo:prateria_di_vetro",
+    "contrattempo:foresta_di_ruggine",
+    "contrattempo:deserto_di_cenere"
+   ]
+  }
+ }
+}

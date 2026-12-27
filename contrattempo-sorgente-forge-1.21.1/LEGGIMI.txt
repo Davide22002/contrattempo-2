@@ -1,0 +1,10 @@
+CONTRATTEMPO 0.1 - sorgente mod per Forge 1.21.1
+NON e' un file da mettere in mods: va prima compilato (lo fa GitHub, gratis).
+
+1. Crea un account su github.com e un nuovo repository.
+2. Estrai questo zip. Nel repository: Add file > Upload files, trascina TUTTO il contenuto estratto, Commit.
+3. La cartella .github e' spesso nascosta. Se nel repository non la vedi: Add file > Create new file,
+   scrivi come nome  .github/workflows/build.yml  e incolla il contenuto di quel file.
+4. Scheda Actions > "Compila la mod": aspetta che finisca.
+5. Se e' verde: apri l'esecuzione e scarica "contrattempo-jar", estrailo e metti il .jar in mods.
+   Se e' rosso: apri il passaggio fallito, copia le righe con "error" e mandale a Claude.

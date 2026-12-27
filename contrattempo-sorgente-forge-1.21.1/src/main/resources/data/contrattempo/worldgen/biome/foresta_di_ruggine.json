@@ -1,0 +1,23 @@
+{
+ "carvers": {},
+ "downfall": 0.0,
+ "temperature": 0.5,
+ "has_precipitation": false,
+ "effects": {
+  "fog_color": 13135930,
+  "sky_color": 2757130,
+  "water_color": 8019199,
+  "water_fog_color": 329011
+ },
+ "spawners": {},
+ "spawn_costs": {},
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [
+   "contrattempo:roccia_foresta_di_ruggine"
+  ]
+ ]
+}
